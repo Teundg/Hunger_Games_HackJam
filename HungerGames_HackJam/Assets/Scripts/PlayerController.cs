@@ -17,15 +17,15 @@ public class PlayerController : MonoBehaviour
 
 
 
-        Vector3 MouseWorldPosition = Camera.main.ScreenToWorldPoint(lookInput);
+       
 
-        MouseWorldPosition.z = 0f;
+      
 
-        Vector3 MouseDirection = (MouseWorldPosition - transform.position).normalized;
+       
 
-        float angle = Mathf.Atan2(MouseDirection.y, MouseDirection.x) * Mathf.Rad2Deg;
+       
 
-        transform.rotation = Quaternion.Euler(0f, 0f, angle);
+        transform.rotation = Quaternion.Euler(0f, 0f, 0f);
 
 
 
