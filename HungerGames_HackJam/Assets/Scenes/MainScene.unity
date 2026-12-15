@@ -242,8 +242,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a3acd7ef5e5b6764fac92f3cbf4e007c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerController
-  groundCheck: {fileID: 0}
-  groundradius: 0.1
+  moveSpeed: 7
+  jumpForce: 7
+  groundCheck: {fileID: 2088265081}
+  groundRadius: 0.2
   whatIsGround:
     serializedVersion: 2
     m_Bits: 64
@@ -373,7 +375,7 @@ Transform:
   m_GameObject: {fileID: 1078410674}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0.42, y: 0.02213, z: 0}
+  m_LocalPosition: {x: 0, y: -0.08, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -626,8 +628,8 @@ GameObject:
   - component: {fileID: 2092150741}
   - component: {fileID: 2092150740}
   - component: {fileID: 2092150742}
-  m_Layer: 0
-  m_Name: Square
+  m_Layer: 6
+  m_Name: testfloor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
