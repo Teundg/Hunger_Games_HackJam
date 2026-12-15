@@ -6,7 +6,7 @@ The yearly Hungry Games have begun, and Peppino Jr. (NO RELATION TO OTHER VIDEO 
 # Who are the characters?
 Peppino Jr. - The Player Character\
 You play as Peppino Jr. He got drafted to the Hungry Games due to his excellent pizza-making skills. 
-![Peppino Jr](HungerGames_HackJam/ReadmeImages/spr_player_idle.png)\
+![Peppino Jr](HungerGames_HackJam/ReadmeImages/spr_player_idle.png)
 
 Jay Leno - The Antagonist
 Jay Leno, host of the Hungry Games, is the main antagonist. He became the host of the Hungry Games after NBC bought out the Capitol and booted the old host. The question now is, will you play the games as intended or take down Leno?
